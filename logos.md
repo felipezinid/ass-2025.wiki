@@ -5,3 +5,7 @@
 ![Sem-título-1](https://github.com/user-attachments/assets/d29a9539-755e-4c46-ab9a-8e242206e02c)
 
 ![Logo-+-CPA-10-e-20-+-CEA-+-CPC](https://github.com/user-attachments/assets/d7ea911c-2839-4dcd-b846-6f7221eaf0fb)
+
+![Logo + CPA 10 e 20 + CX](https://github.com/user-attachments/assets/32c14358-05fa-47c8-8627-47f1e5f96e5d)
+
+![Logo + CPA 10 e 20 + CEA](https://github.com/user-attachments/assets/4c8757f6-40c7-4a82-8919-7293659d3011)
