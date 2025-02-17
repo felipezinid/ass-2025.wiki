@@ -11,3 +11,5 @@
 ![Logo + CPA 10 e 20 + CEA](https://github.com/user-attachments/assets/4c8757f6-40c7-4a82-8919-7293659d3011)
 
 ![Logo-+-CPA-10-e-20-+-EspCons-+-EspCambio](https://github.com/user-attachments/assets/b7052550-5dfe-449f-b75b-d0c8356a6d6f)
+
+![Logo-+-CPA-20](https://github.com/user-attachments/assets/03b93d17-dbad-40be-bd64-7bd51c370452)
