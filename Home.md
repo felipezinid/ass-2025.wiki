@@ -2,3 +2,6 @@
 
 
 ![Assinatura-de-Email-Felipe-Diniz---MediaQualidade](https://github.com/user-attachments/assets/5cbbd247-bbd5-487e-9219-19a7a9e84086)
+
+
+![Cópia de FEED - Palestra I A - Hub Goiás (608 x 170 px)](https://github.com/user-attachments/assets/4f53bc9d-104f-4b3f-9af7-a711a3a6f90c)
