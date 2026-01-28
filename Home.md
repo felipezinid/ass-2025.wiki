@@ -5,3 +5,9 @@
 
 
 ![Cópia de FEED - Palestra I A - Hub Goiás (608 x 170 px)](https://github.com/user-attachments/assets/4f53bc9d-104f-4b3f-9af7-a711a3a6f90c)
+
+
+![NEUZIVON---ASSINATURA-MGBA---COML-](https://github.com/user-attachments/assets/8c3deda4-50e3-4840-a03e-32cfa0b1d5e9)
+
+
+![TAVARES---ASSINATURA-MGBA---COML-](https://github.com/user-attachments/assets/fbce9fa0-302e-4da2-a661-f28e776287d2)
