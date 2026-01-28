@@ -10,4 +10,4 @@
 ![NEUZIVON---ASSINATURA-MGBA---COML-](https://github.com/user-attachments/assets/8c3deda4-50e3-4840-a03e-32cfa0b1d5e9)
 
 
-![TAVARES---ASSINATURA-MGBA---COML-](https://github.com/user-attachments/assets/fbce9fa0-302e-4da2-a661-f28e776287d2)
+![TAVARES---ASSINATURA-MGBA---COML-](https://github.com/user-attachments/assets/4dea143c-95d2-4564-baa8-f8700b63d9cf)
